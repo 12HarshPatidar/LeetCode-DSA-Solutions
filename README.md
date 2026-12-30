@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/0041-first-missing-positive) |
 | [0074-search-a-2d-matrix](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/0078-subsets) |
+| [0088-merge-sorted-array](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0086-partition-list](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/0086-partition-list) |
+| [0088-merge-sorted-array](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/0088-merge-sorted-array) |
 | [0142-linked-list-cycle-ii](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/0202-happy-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/0088-merge-sorted-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1833-maximum-ice-cream-bars](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/12HarshPatidar/LeetCode-DSA-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
